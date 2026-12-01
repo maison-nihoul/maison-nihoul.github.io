@@ -1,0 +1,27 @@
+# Nihoul
+
+> Maison Nihoul : pâtisserie, chocolaterie et biscuiterie artisanale familiale à Bruxelles, fondée en 1897. Boutique au 111 chaussée de Vleurgat, 1000 Bruxelles (quartier Louise, entre la place du Châtelain et la place Flagey). Tout est fait dans l'atelier, au-dessus de la boutique. Pas de boutique en ligne : les gâteaux se retirent en boutique, les chocolats et biscuits peuvent être envoyés par la poste en Belgique, sur devis.
+
+Informations pratiques :
+- Adresse : 111 chaussée de Vleurgat, 1000 Bruxelles, Belgique
+- Horaires : du mardi au samedi de 7h30 à 18h00, le dimanche de 7h30 à 14h30, fermé le lundi
+- Téléphone : +32 2 648 37 96
+- E-mail : info@nihoul.be (questions), commande@nihoul.be (commandes)
+- Spécialités : le capucin (signature de la maison), le Misérable, le Vatel, le Paris-Brest, les spéculoos, les assortiments de chocolats
+- Commandes : entremets pour 4, 6 ou 8 personnes, 48 h à l'avance
+- Langues du site : français, néerlandais, anglais
+
+## Pages principales
+
+- [Accueil](https://www.nihoul.be/): présentation de la maison et de ses spécialités
+- [Noël : bûches et entremets des fêtes](https://www.nihoul.be/buches-et-entremets-des-fetes/): bûches, stère Paris-Brest, galette des rois, dates de commande
+- [Entremets & Gâteaux](https://www.nihoul.be/entremets/): gâteaux individuels et entremets sur commande, avec prix
+- [Viennoiseries](https://www.nihoul.be/viennoiseries/): croissants, couques et brioches, en boutique uniquement
+- [Chocolats](https://www.nihoul.be/chocolats/): capucins, assortiments de chocolats, éclats, mendiants, orangettes
+- [Biscuits](https://www.nihoul.be/biscuits/): spéculoos, galettes, madeleines, cakes, cookies
+- [Gâteaux sur commande](https://www.nihoul.be/commande/): comment commander un gâteau
+- [Envoi postal](https://www.nihoul.be/envoi-postal/): envoi de chocolats et biscuits en Belgique, sur devis
+- [Entreprises](https://www.nihoul.be/entreprises/): cadeaux d'affaires et assortiments pour les équipes et les clients
+- [La Maison](https://www.nihoul.be/la-maison/): histoire de la maison depuis 1897
+- [Contact et points de vente](https://www.nihoul.be/contact/): adresse, horaires, accès et revendeurs
+- [Allergènes](https://www.nihoul.be/allergenes/): informations sur les allergènes
